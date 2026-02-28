@@ -1,0 +1,9 @@
+# Ignore MySQL binary files
+*.myd
+*.myi
+*.ibd
+*.frm
+
+# Ignore system files
+.DS_Store
+Thumbs.db
